@@ -1,0 +1,6 @@
+{
+  "name": "ERP & CRM Dashboard",
+  "description": "Comprehensive Arabic RTL ERP & CRM System with Dark theme and Soft Deletes",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
